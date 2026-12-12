@@ -1,0 +1,15 @@
+Pergunta direta para quem usa sistemas, planilhas e softwares em processos de Boas Práticas:
+
+Se um resultado for alterado hoje, você consegue mostrar amanhã:
+→ quem alterou?
+→ quando?
+→ o que havia antes e o que ficou depois?
+→ por quê?
+
+Na fabricação de medicamentos, a IN 134/2022 da Anvisa trata dos sistemas computadorizados e da trilha de auditoria. Mas a lógica vale para laboratório, distribuição, produtos para saúde e pesquisa clínica: dado que sustenta uma decisão de qualidade precisa ser confiável, rastreável e inalterável sem registro.
+
+A planilha que “sempre funcionou” costuma ser o primeiro achado de integridade de dados.
+
+👉 A ConceitoQ valida sistemas computadorizados e avalia integridade de dados. Chame no WhatsApp pelo link da bio.
+
+#ConceitoQ #AssuntosRegulatórios #GarantiaDaQualidade #Anvisa #IntegridadeDeDados #ValidaçãoDeSistemas #IN134 #DataIntegrity
